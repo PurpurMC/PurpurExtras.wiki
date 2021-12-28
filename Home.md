@@ -1,0 +1,27 @@
+# Configuration
+
+## items
+
+### beehive-lore
+
+If true, will add lore with amount of bees and honey to the picked up hives.
+
+## gameplay-settings
+
+### respawn-anchor-needs-charges
+If false, will make it so respawn anchors will never run out of charges.
+
+## chat
+
+### escape-commands
+Allows players to send a message with a slash at the start by escaping it with backslash (`\/command` that will appear as `/command` in chat).
+
+## anvil-crushes-blocks
+
+If enabled, block list will be used. Key is the block material that will be converted from and value is block material that will be converted to. In default config if anvil falls on a cobblestone block, that cobblestone will be converted to sand.
+
+## dispenser
+
+### break-blocks
+
+If a tool categoty is enabled, that tool dispensed from dispenser will destroy the block in front of it. It will only destroy blocks that tool can destroy and it will destroy them like that tool was used on it, so wooden pickaxe will destroy diamond ore, but will not drop any items.
