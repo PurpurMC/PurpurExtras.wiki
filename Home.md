@@ -25,3 +25,11 @@ If enabled, block list will be used. Key is the block material that will be conv
 ### break-blocks
 
 If a tool categoty is enabled, that tool dispensed from dispenser will destroy the block in front of it. It will only destroy blocks that tool can destroy and it will destroy them like that tool was used on it, so wooden pickaxe will destroy diamond ore, but will not drop any items.
+
+### shears-shear-pumpkin
+
+If enabled, when shears are dispensed and there's a pumpkin in front of a dispenser, shears will be used, making carved pumpkin.
+
+### puts-discs-in-jukebox
+
+If enabled, dispensers will be able to insert into or swap music discs in jukeboxes.
