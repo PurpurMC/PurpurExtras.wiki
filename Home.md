@@ -33,3 +33,9 @@ If enabled, when shears are dispensed and there's a pumpkin in front of a dispen
 ### puts-discs-in-jukebox
 
 If enabled, dispensers will be able to insert into or swap music discs in jukeboxes.
+
+## grindstone
+
+### gives-enchants-back
+
+If enabled and player has books in their inventory while disenchanting item in a grindstone, books will be consumed to return the enchantments removed from the item to the player. No exp will drop when doing this.
