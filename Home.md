@@ -1,5 +1,9 @@
 # Configuration
 
+### use-notarget-permissions
+
+If enabled, players having `target.bypass.<mojang_mob_name>` permission won't be targetted by that type of mob.
+
 ## items
 
 ### beehive-lore
@@ -39,3 +43,9 @@ If enabled, dispensers will be able to insert into or swap music discs in jukebo
 ### gives-enchants-back
 
 If enabled and player has books in their inventory while disenchanting item in a grindstone, books will be consumed to return the enchantments removed from the item to the player. No exp will drop when doing this.
+
+## rideables
+
+### mob-needs-to-be-nametagged-to-ride
+
+If enabled, only nametagged mobs can be mounted/steered using purpur's rideable option.
