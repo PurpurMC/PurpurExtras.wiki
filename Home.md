@@ -10,6 +10,10 @@ If enabled, players having `target.bypass.<mojang_mob_name>` permission won't be
 
 If true, will add lore with amount of bees and honey to the picked up hives.
 
+## lightning-transforms-entities
+
+If enabled, entities with type on the left will be transformed into entity of type on the right. This overrides vanilla transformations.
+
 ## gameplay-settings
 
 ### respawn-anchor-needs-charges
