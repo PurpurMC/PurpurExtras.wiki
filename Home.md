@@ -53,3 +53,9 @@ If enabled and player has books in their inventory while disenchanting item in a
 ### mob-needs-to-be-nametagged-to-ride
 
 If enabled, only nametagged mobs can be mounted/steered using purpur's rideable option.
+
+## furnace
+
+### burn-time
+
+If enabled, multiplier field will be used to modify fuel burn time in furnaces.
