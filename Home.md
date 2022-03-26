@@ -59,3 +59,10 @@ If enabled, only nametagged mobs can be mounted/steered using purpur's rideable 
 ### burn-time
 
 If enabled, multiplier field will be used to modify fuel burn time in furnaces.
+
+## totem
+
+### work-on-void-death
+
+If enabled, totem of undying will save players from death in the void and will teleport them to the last place their feet touched the ground. If for any reason that position is not found, they will be teleported to world spawn.
+
