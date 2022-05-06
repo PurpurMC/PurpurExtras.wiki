@@ -66,3 +66,8 @@ If enabled, multiplier field will be used to modify fuel burn time in furnaces.
 
 If enabled, totem of undying will save players from death in the void and will teleport them to the last place their feet touched the ground. If for any reason that position is not found, they will be teleported to world spawn.
 
+## mobs
+
+### skeleton give-wither-rose-for-wither-skeleton
+
+Right-clicking a skeleton while holding wither rose will convert the skeleton to wither skeleton.
