@@ -12,7 +12,12 @@ If true, will add lore with amount of bees and honey to the picked up hives.
 
 ## lightning-transforms-entities
 
-If enabled, entities with type on the left will be transformed into entity of type on the right. This overrides vanilla transformations.
+If enabled, entities with type on the left will be transformed into entity of type on the right. This overrides vanilla transformations. Vanilla mob ids are used to identify mobs. There are also special cases:
+
+- `killer_bunny` - a killer bunny
+- `jeb_sheep` - rainbow sheep
+- `johhny` - vindicator aggressive to most mobs
+- `toast` - special variant of rabbit
 
 ## gameplay-settings
 
