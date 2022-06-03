@@ -24,6 +24,12 @@ If enabled, entities with type on the left will be transformed into entity of ty
 ### respawn-anchor-needs-charges
 If false, will make it so respawn anchors will never run out of charges.
 
+### open-iron-doors-with-hand
+Allows opening iron doors with a hand, just like wooden doors.
+
+### open-iron-trapdoors-with-hand
+Allows opening iron trapdoors with a hand, just like wooden trapdoors.
+
 ## chat
 
 ### escape-commands
