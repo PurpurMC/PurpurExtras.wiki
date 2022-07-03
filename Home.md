@@ -1,8 +1,10 @@
 # Configuration
 
 ### use-notarget-permissions
-
 If enabled, players having `target.bypass.<mojang_mob_name>` permission won't be targetted by that type of mob.
+
+### dye-boss-bars
+If enabled, allows players to dye boss health bars by right-clicking the boss with a dye item.
 
 ## items
 
@@ -18,6 +20,11 @@ If enabled, entities with type on the left will be transformed into entity of ty
 - `jeb_sheep` - rainbow sheep
 - `johhny` - vindicator aggressive to most mobs
 - `toast` - special variant of rabbit
+
+## blocks
+
+### chorus-flowers-always-drop
+Makes it so chorus flowers always drop, no matter if they were destroyed directly or not.
 
 ## gameplay-settings
 
