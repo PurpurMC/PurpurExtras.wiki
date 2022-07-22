@@ -29,6 +29,17 @@ Right click when sneaking on an item frame with item inside of it will make the 
 ### chorus-flowers-always-drop
 Makes it so chorus flowers always drop, no matter if they were destroyed directly or not.
 
+## block-building-above-nether
+
+### enabled
+Enables the feature.
+
+### height-limit
+Maximum height players without `purpurextras.netherbuildheightbypass` permission can build in nether worlds.
+
+### no-permission-message
+Message to display in action bar when trying to build above set limit in nether worlds.
+
 ## gameplay-settings
 
 ### respawn-anchor-needs-charges
@@ -39,6 +50,9 @@ Allows opening iron doors with a hand, just like wooden doors.
 
 ### open-iron-trapdoors-with-hand
 Allows opening iron trapdoors with a hand, just like wooden trapdoors.
+
+### spawner-placement-requires-specific-permission
+Players will need `purpurextras.spawnerplace.<mobtype>` permission to place spawners of that mob.
 
 ## chat
 
