@@ -23,6 +23,9 @@ If enabled, entities with type on the left will be transformed into entity of ty
 
 ## blocks
 
+### shift-right-click-for-invisible-item-frames
+Right click when sneaking on an item frame with item inside of it will make the item frame invisible. Requires `purpurextras.invisibleframes` permission.
+
 ### chorus-flowers-always-drop
 Makes it so chorus flowers always drop, no matter if they were destroyed directly or not.
 
