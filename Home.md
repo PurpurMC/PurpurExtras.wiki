@@ -67,11 +67,15 @@ If enabled, block list will be used. Key is the block material that will be conv
 
 ### break-blocks
 
-If a tool categoty is enabled, that tool dispensed from dispenser will destroy the block in front of it. It will only destroy blocks that tool can destroy and it will destroy them like that tool was used on it, so wooden pickaxe will destroy diamond ore, but will not drop any items.
+If a tool category is enabled, that tool dispensed from dispenser will destroy the block in front of it. It will only destroy blocks that tool can destroy and it will destroy them like that tool was used on it, so wooden pickaxe will destroy diamond ore, but will not drop any items.
 
 ### shears-shear-pumpkin
 
 If enabled, when shears are dispensed and there's a pumpkin in front of a dispenser, shears will be used, making carved pumpkin.
+
+### interact-with-cauldron
+
+If enabled, will allow dispensers fill and empty cauldrons.
 
 ### puts-discs-in-jukebox
 
@@ -100,9 +104,3 @@ If enabled, multiplier field will be used to modify fuel burn time in furnaces.
 ### work-on-void-death
 
 If enabled, totem of undying will save players from death in the void and will teleport them to the last place their feet touched the ground. If for any reason that position is not found, they will be teleported to world spawn.
-
-## mobs
-
-### skeleton give-wither-rose-for-wither-skeleton
-
-Right-clicking a skeleton while holding wither rose will convert the skeleton to wither skeleton.
