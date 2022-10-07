@@ -6,6 +6,14 @@ If enabled, players having `target.bypass.<mojang_mob_name>` permission won't be
 ### dye-boss-bars
 If enabled, allows players to dye boss health bars by right-clicking the boss with a dye item.
 
+### shields
+
+#### damage-reduction
+Value between 0 and 1. This is the percentage of damage reduction that defending with a shield will provide. By default shield reduces 100% of the damage (1.0).
+
+#### cooldown
+Amount of ticks (1/20th of a second) of cooldown for a shield after hitting it with an axe crit. By default this is 100 ticks (5 seconds).
+
 ## items
 
 ### beehive-lore
