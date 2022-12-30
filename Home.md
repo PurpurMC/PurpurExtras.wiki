@@ -62,6 +62,22 @@ Allows opening iron trapdoors with a hand, just like wooden trapdoors.
 ### spawner-placement-requires-specific-permission
 Players will need `purpurextras.spawnerplace.<mobtype>` permission to place spawners of that mob.
 
+### fall-damage-when-jump-boost-applied
+Toggles if entities with jump boost effect will  take fall damage
+
+## smithing-table
+
+### tools
+
+#### wood-to-stone
+Allows upgrading wooden tools to stone
+
+#### stone-to-iron
+Allows upgrading stone tools to iron
+
+#### iron-to-diamond
+Allows upgrading iron tools to diamond
+
 ## chat
 
 ### escape-commands
