@@ -3,6 +3,12 @@
 ### use-notarget-permissions
 If enabled, players having `target.bypass.<mojang_mob_name>` permission won't be targetted by that type of mob.
 
+### anvil-splits-minecarts
+If enabled, dropping an anvil from significant height onto minecart with content (chest minecart, furnace minecart, etc.) in its item form, it will not destroy the item, but split the minecart and the content and drop them both.
+
+### anvil-splits-boats
+If enabled, dropping an anvil from significant height onto chest boat in its item form, it will not destroy the item, but split the boat and the chest and drop them both.
+
 ### dye-boss-bars
 If enabled, allows players to dye boss health bars by right-clicking the boss with a dye item.
 
