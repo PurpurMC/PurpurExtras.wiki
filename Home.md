@@ -74,6 +74,9 @@ Players will need `purpurextras.spawnerplace.<mobtype>` permission to place spaw
 ### fall-damage-when-jump-boost-applied
 Toggles if entities with jump boost effect will  take fall damage
 
+### run-faster-on-paths
+If multiplier value is higher than 0, player will gain speed potion effect of the level of that value. This only accepts integer values. Which blocks count as paths can be configured by listing them in `path-blocks` list.
+
 ## smithing-table
 
 ### tools
