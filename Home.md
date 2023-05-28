@@ -1,7 +1,7 @@
 # Configuration
 
 ### unlock-all-recipes-on-join
-Unlocks all available recipes on join. Players can be exampt from this by denying them `purpurextras.unlockallrecipesonjoin` permission.
+Unlocks all available recipes on join. Players can be exempt from this by denying them `purpurextras.unlockallrecipesonjoin` permission.
 
 ### use-notarget-permissions
 If enabled, players having `target.bypass.<mojang_mob_name>` permission won't be targetted by that type of mob.
