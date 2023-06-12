@@ -5,7 +5,7 @@ Unlocks all available recipes on join. Players can be exempt from this by denyin
 
 ### protect-blocks-with-loot
 
-Makes it so blocks with loot tables are protected from being destroyed. By default they can be destroyed while holding sneak, but it's configurable. Can be bypassed with `purpurextras.loot-block-protection-bypass` permission. Message displayed can be configured.
+Makes it so blocks with loot tables are protected from being destroyed. By default they can be destroyed while holding sneak, but it's configurable. Can be bypassed with `purpurextras.loot-block-protection-bypass` permission. Message displayed can be configured. [Message type](https://github.com/PurpurMC/PurpurExtras/wiki#message-types) can be configured.
 
 ### use-notarget-permissions
 If enabled, players having `target.bypass.<mojang_mob_name>` permission won't be targetted by that type of mob.
