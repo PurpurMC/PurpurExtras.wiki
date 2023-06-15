@@ -7,6 +7,9 @@ Unlocks all available recipes on join. Players can be exempt from this by denyin
 
 Makes it so blocks with loot tables are protected from being destroyed. By default they can be destroyed while holding sneak, but it's configurable. Can be bypassed with `purpurextras.lootblockprotectionbypass` permission. Message displayed can be configured. [Message type](https://github.com/PurpurMC/PurpurExtras/wiki#message-types) can be configured.
 
+### stonecutter-damage-filter
+If enabled, allows filtering which entity types don't get damaged by stonecutters if [stonecutter dealing damage](https://purpurmc.org/docs/Configuration/stonecutter_1) Purpur feature is enabled.
+
 ### use-notarget-permissions
 If enabled, players having `target.bypass.<mojang_mob_name>` permission won't be targetted by that type of mob.
 
@@ -75,6 +78,9 @@ Allows opening iron trapdoors with a hand, just like wooden trapdoors.
 ### spawner-placement-requires-specific-permission
 Players will need `purpurextras.spawnerplace.<mobtype>` permission to place spawners of that mob.
 
+### cancel-damage-from-pet-owner
+If enabled, pet owners will not be able to harm their own pets.
+
 ### fall-damage-when-jump-boost-applied
 Toggles if entities with jump boost effect will  take fall damage
 
@@ -98,6 +104,9 @@ Allows upgrading iron tools to diamond
 
 ### escape-commands
 Allows players to send a message with a slash at the start by escaping it with backslash (`\/command` that will appear as `/command` in chat).
+
+### send-sleep-percentage-message
+If enabled, sends messages in chat containing amount of players required to sleep based on playersSleepingPercentage gamerule. 
 
 ## anvil-crushes-blocks
 
