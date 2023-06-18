@@ -4,8 +4,10 @@
 Unlocks all available recipes on join. Players can be exempt from this by denying them `purpurextras.unlockallrecipesonjoin` permission.
 
 ### protect-blocks-with-loot
-
 Makes it so blocks with loot tables are protected from being destroyed. By default they can be destroyed while holding sneak, but it's configurable. Can be bypassed with `purpurextras.lootblockprotectionbypass` permission. Message displayed can be configured. [Message type](https://github.com/PurpurMC/PurpurExtras/wiki#message-types) can be configured.
+
+### create-suspicious-blocks
+If enabled, players will be able to shift-right click on sand and gravel with items in their hands to create suspicious blocks and put held item inside. Held item will disappear from player's hand and will be added as loot inside the suspicious block. Only one item can be added per block.
 
 ### stonecutter-damage-filter
 If enabled, allows filtering which entity types don't get damaged by stonecutters if [stonecutter dealing damage](https://purpurmc.org/docs/Configuration/stonecutter_1) Purpur feature is enabled.
