@@ -1,1 +1,1 @@
-## Documentation has been moved to [Purpur documentation page](https://purpurmc.org/docs/purpurextras/)
+# Documentation has been moved to [Purpur documentation page](https://purpurmc.org/docs/purpurextras/)
